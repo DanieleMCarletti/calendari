@@ -1542,11 +1542,11 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
 LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AC Milan - Frosinone
+SUMMARY:AC Milan - Frosinone (5-1)
 DTSTART;TZID=Europe/Rome:20261122T180000
 DTEND;TZID=Europe/Rome:20261122T194500
 DTSTAMP:20261122T170000Z
-UID:f0ab07fce0642e29@calendari.danielecarletti
+UID:26c4d650e03ac5f7@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=ac-milan\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.
  com/fixtures
