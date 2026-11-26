@@ -1553,11 +1553,11 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
 LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Inter - VfB Stuttgart [CL]
+SUMMARY:Inter - VfB Stuttgart [CL] (2-0)
 DTSTART;TZID=Europe/Rome:20261125T210000
 DTEND;TZID=Europe/Rome:20261125T224500
 DTSTAMP:20261125T200000Z
-UID:6060fb14055e2912@calendari.danielecarletti
+UID:ea6d9c697a8a935a@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=inter\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.com
  /fixtures
