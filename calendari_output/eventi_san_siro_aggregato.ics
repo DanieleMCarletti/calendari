@@ -1564,11 +1564,11 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
 LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Inter - FC Genoa
+SUMMARY:Inter - FC Genoa (4-0)
 DTSTART;TZID=Europe/Rome:20261128T204500
 DTEND;TZID=Europe/Rome:20261128T223000
 DTSTAMP:20261128T194500Z
-UID:44f2a89e42e22dd0@calendari.danielecarletti
+UID:0c975eff688747f0@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=inter\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.com
  /fixtures
