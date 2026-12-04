@@ -1727,6 +1727,16 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
 LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Inter - Winnaar Groep D [COP]
+DTSTART;TZID=Europe/Rome:20270203T000000
+DTEND;TZID=Europe/Rome:20270204T000000
+DTSTAMP:20270202T230000Z
+UID:f5041f80c430b4a3@calendari.danielecarletti
+DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
+ th=inter\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.com
+ /fixtures
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Inter - Cagliari
 DTSTART;TZID=Europe/Rome:20270207T210000
 DTEND;TZID=Europe/Rome:20270207T224500
