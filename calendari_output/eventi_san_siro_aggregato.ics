@@ -1585,11 +1585,11 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  /fixtures
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AC Milan - Parma
+SUMMARY:AC Milan - Parma (1-0)
 DTSTART;TZID=Europe/Rome:20261206T204500
 DTEND;TZID=Europe/Rome:20261206T223000
 DTSTAMP:20261206T194500Z
-UID:e2ccb7afedddbc83@calendari.danielecarletti
+UID:751431bd8257e74c@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=ac-milan\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.
  com/fixtures
