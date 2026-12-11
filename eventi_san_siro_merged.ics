@@ -1596,11 +1596,11 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
 LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AC Milan - Sunderland [EL]
+SUMMARY:AC Milan - Sunderland [EL] (3-0)
 DTSTART;TZID=Europe/Rome:20261210T210000
 DTEND;TZID=Europe/Rome:20261210T224500
 DTSTAMP:20261210T200000Z
-UID:7b8843f2c28b67ca@calendari.danielecarletti
+UID:52bf0e4ea60ec85d@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=ac-milan\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.
  com/fixtures
