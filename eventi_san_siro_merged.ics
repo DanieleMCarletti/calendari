@@ -1673,10 +1673,10 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AC Milan - Torino
-DTSTART;TZID=Europe/Rome:20270117T210000
-DTEND;TZID=Europe/Rome:20270117T224500
-DTSTAMP:20270117T200000Z
-UID:6d0a51a063a9d9de@calendari.danielecarletti
+DTSTART;TZID=Europe/Rome:20270117T180000
+DTEND;TZID=Europe/Rome:20270117T194500
+DTSTAMP:20270117T170000Z
+UID:7f5f5227b179e600@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=ac-milan\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.
  com/fixtures
@@ -1695,10 +1695,10 @@ LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Inter - Venezia
-DTSTART;TZID=Europe/Rome:20270124T210000
-DTEND;TZID=Europe/Rome:20270124T224500
-DTSTAMP:20270124T200000Z
-UID:b32efaad582a6eb3@calendari.danielecarletti
+DTSTART;TZID=Europe/Rome:20270123T180000
+DTEND;TZID=Europe/Rome:20270123T194500
+DTSTAMP:20270123T170000Z
+UID:aea1f62ca621a849@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=inter\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.com
  /fixtures
@@ -1727,11 +1727,11 @@ DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
 LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Inter - Winnaar Groep D [COP]
+SUMMARY:Inter - Bologna [COP]
 DTSTART;TZID=Europe/Rome:20270203T000000
 DTEND;TZID=Europe/Rome:20270204T000000
 DTSTAMP:20270202T230000Z
-UID:f5041f80c430b4a3@calendari.danielecarletti
+UID:97039252de51ae16@calendari.danielecarletti
 DESCRIPTION:Calendar not up to date? Check https://fixtur.es/up-to-date?pa
  th=inter\n\nSupport Fixtur.es via Buy Me a Coffee https://buymeacoffee.com
  /fixtures
